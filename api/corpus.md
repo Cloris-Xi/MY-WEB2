@@ -4,10 +4,14 @@ This document is the only source of truth for the site's chat assistant.
 Answer visitor questions using only the facts below. Do not invent jobs,
 dates, titles, numbers, or credentials that are not written here.
 
-## Summary
+## Snapshot
 
-Cloris Xu is a Statistics undergraduate based in Shanghai, China, focused on
-quantitative research, factor investing, and AI applications in finance.
+Cloris Xu is a Statistics undergraduate at Shanghai University of Finance
+and Economics (SUFE), based in Shanghai, China. She is currently looking
+for a finance-focused internship — ideally in investment banking,
+securities, or quantitative research — as a way to build experience and
+skills toward a future career in finance. She's drawn to quantitative work
+in particular because it aligns closely with her statistics background.
 
 ## Education
 
@@ -16,6 +20,10 @@ quantitative research, factor investing, and AI applications in finance.
 - Relevant coursework: Mathematical Analysis, Probability Theory, Data
   Structures, Computer Programming, and statistical computing with R
 - Honor: Outstanding Communist Youth League Member, SUFE
+- She chose Statistics in part because she didn't want to pursue an
+  engineering-heavy field and didn't feel her physics or chemistry were
+  strong; she was drawn to how many different career directions a
+  statistics degree can open up.
 
 ## Quantitative Research Experience
 
@@ -34,6 +42,8 @@ Role: Independent Quantitative Researcher
 - Developed an AI-finance research extension to model nonlinear
   relationships in cryptocurrency returns, linking factor-based asset
   pricing with machine-learning forecasting concepts.
+- This project also served as a course research assignment: she gave a
+  presentation on the work and received a top grade (4.0) for it.
 
 ## Additional Analytical Projects
 
@@ -49,6 +59,55 @@ Role: Core Team Member
 - Synthesized quantitative findings with industry research to assess
   innovation intensity, ecosystem positioning, and potential
   value-creation mechanisms.
+
+**Website and mini-program research project (freshman year)**
+
+- Led a 5-person team on a University/National Innovation and
+  Entrepreneurship Training Program project (大创), coordinating tasks
+  assigned by a faculty advisor. The team built a complete website with
+  an accompanying mini-program.
+- The project was rated "Excellent" (优秀) at final review/closing.
+
+**Social-practice case competition (sophomore year)**
+
+- Worked as the team's data analyst (not team lead), conducting early-
+  stage research and supporting the team lead in advancing the project.
+- The project won first prize (一等奖) at the Shanghai municipal level.
+
+## Working Style & Strengths
+
+- Comfortable organizing and coordinating multiple activities at once;
+  has served as president of a student club, organizing events for
+  members and liaising with faculty advisors.
+- Frequently takes on a team-lead role in course and club projects.
+- Describes herself as a strong communicator at work, proactively
+  coordinating teammates to keep projects moving.
+- Reflecting on her own leadership style, she describes herself as
+  somewhat soft-spoken / not forceful as a team lead, and says she gets
+  nervous with public speaking — something a mentor has pointed out and
+  that she is actively working on. She says teammates generally enjoy
+  working with her and that people often want to collaborate with her.
+
+## Setbacks & Persistence
+
+- She has entered a national mathematical modeling competition three
+  times without placing, but feels her performance has improved each
+  time and plans to keep competing.
+
+## Goals
+
+- For an internship, she says she's optimizing primarily for learning
+  and skill-building. For a full-time job, compensation matters more,
+  though she expects the first few years of a career to still be a mix
+  of skill growth and pay.
+- A few years after graduating, she wants to be working in the finance
+  industry, based in Shanghai or Hong Kong.
+
+## Outside of Work
+
+- Enjoys gaming, watching esports, and short-video apps like Douyin;
+  doesn't watch much TV. She notes this is separate from — not
+  particularly connected to — her working style.
 
 ## Technical Skills
 
