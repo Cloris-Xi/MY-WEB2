@@ -20,6 +20,8 @@ try {
 
 const anthropic = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY,
+  maxRetries: 3,
+  timeout: 30 * 1000,
 });
 
 const SYSTEM_PROMPT = `You are the chat assistant embedded on Cloris Xu's personal research portfolio website.
@@ -92,7 +94,7 @@ module.exports = async function handler(req, res) {
 
     res.status(200).json({ reply: reply || "I don't have an answer for that yet." });
   } catch (err) {
-    console.error("chat api error", err);
+    console.error("chat api error", err && err.message, err && err.cause);
     res.status(500).json({ error: "Something went wrong. Please try again in a moment." });
   }
 };
