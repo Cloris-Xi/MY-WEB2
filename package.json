@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "description": "Personal research portfolio for Cloris Xu, with a chat widget backed by a Vercel serverless function.",
+  "engines": {
+    "node": "20.x"
+  },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.32.1"
+    "@anthropic-ai/sdk": "0.32.1"
   }
 }
